@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Sql/">
+    <File Path="DDL.sql" />
+    <File Path="Query.sql" />
+  </Folder>
+  <Project Path="userManagament-Domain/UserManagament-Domain.csproj" Id="8b520057-6b58-49a5-b0a6-be53df102fc1" />
+  <Project Path="UserManagament-Infrastucture/UserManagament-Infrastucture.csproj" Id="62395ae8-5480-4204-99ae-db153c141806" />
+  <Project Path="userManagament/UserManagament-Api.csproj" />
+</Solution>
