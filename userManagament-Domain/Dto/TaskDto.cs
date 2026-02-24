@@ -12,9 +12,9 @@ namespace userManagament_Domain.Dto
     {
         public long? Id { get; set; }
         [Required]
-        public string Title { get; set; }
-        [Required]
-        public string Status { get; set; }
+        public string Title { get; set; }        
+        public string? Status { get; set; }
+
         [Required]
         public Task_Status NewStatus { get; set; }
         [Required]
