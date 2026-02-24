@@ -42,6 +42,7 @@ Este proyecto es una solución integral para la gestión de usuarios, desarrolla
 ##  Configuración del Frontend
 
 ### Requisitos Previos
+*   **Repositorio** https://github.com/aQuinones428/UserManagament-frontEnd.git
 *   **Node.js** (LTS recomendado).
 *   **Angular CLI** instalado globalmente (`npm install -g @angular/cli`).
 
