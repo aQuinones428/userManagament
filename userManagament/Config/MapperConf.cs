@@ -16,7 +16,7 @@ namespace UserManagament.Config
             CreateMap<Tasks, TaskDto>()
                 .ForMember(x => x.Id, y => y.MapFrom(z => z.Id))
                 .ForMember(x => x.Title, y => y.MapFrom(z => z.Title))
-                .ForMember(x => x.Status, y => y.MapFrom(z => z.Status));
+                .ForMember(x => x.Status, y => y.MapFrom(z => z.Status.ToString()));
             CreateMap<TaskDto, Tasks>()
                 .ForMember(x => x.Id, y => y.MapFrom(z => z.Id))
                 .ForMember(x => x.Title, y => y.MapFrom(z => z.Title))

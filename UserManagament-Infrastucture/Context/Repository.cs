@@ -1,9 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
 using userManagament_Domain.Interfaces.Repositories;
-using UserManagament_Infrastucture.Context;
 
-namespace Asopmen_Authenticator_Infrastucture.Context
+namespace UserManagament_Infrastucture.Context
 {
     public class Repository<TEntity> : IRepository<TEntity> where TEntity : class
     {

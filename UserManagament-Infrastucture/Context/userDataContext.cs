@@ -2,6 +2,7 @@
 
 using userManagament_Domain.Entity;
 using UserManagament_Infrastucture.EntityConfig;
+
 namespace UserManagament_Infrastucture.Context
 {
     public class userDataContext : DbContext

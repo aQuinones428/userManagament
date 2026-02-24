@@ -10,7 +10,7 @@ namespace userManagament_Domain.Interfaces.Services
 {
     public interface ITaskServices
     {
-        Task<IEnumerable<Tasks>> GetTasks();
+        Task<IEnumerable<TaskDto>> GetTasks();
         Task<Tasks> CreateTasks(TaskDto task);
         Task<Tasks> setStatusTasks(long taskid, TaskDto task);
     }

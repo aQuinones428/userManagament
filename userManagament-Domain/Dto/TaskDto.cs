@@ -14,7 +14,7 @@ namespace userManagament_Domain.Dto
         [Required]
         public string Title { get; set; }
         [Required]
-        public Task_Status Status { get; set; }
+        public string Status { get; set; }
         [Required]
         public Task_Status NewStatus { get; set; }
         [Required]

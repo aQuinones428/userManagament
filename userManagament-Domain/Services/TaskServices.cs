@@ -55,12 +55,14 @@ namespace userManagament_Domain.Services
             }
         }
 
-        public async Task<IEnumerable<Tasks>> GetTasks()
+        public async Task<IEnumerable<TaskDto>> GetTasks()
         {
             try
             {
-                return await _taskRepository.GetTasks();
+                var tasks = await _taskRepository.GetTasks();
+                return mapper.Map<IEnumerable<TaskDto>>(tasks);
             }
+
             catch (Exception ex)
             {
                 logger.LogError(ex, "Error on class TaskServices method GetTasks ");
@@ -80,7 +82,7 @@ namespace userManagament_Domain.Services
                 }
 
                 if (task.NewStatus == Task_Status.Done 
-                    && task.Status == Task_Status.Pending) { 
+                    && task.Status == Task_Status.Pending.ToString()) { 
                     throw new ArgumentException("Task cannot be set to Completed if it is still Pending.");
                 }
                 taskEntity.Status = task.NewStatus;
